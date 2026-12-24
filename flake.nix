@@ -40,8 +40,8 @@
           "x86_64-linux"
           "aarch64-linux"
         ];
-        projects = {
-          inherit caisson;
+        projects = dependencies: {
+          inherit (dependencies) caisson;
         };
 
         inherit (caisson.lib.caisson.conventions ./.)
